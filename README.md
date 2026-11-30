@@ -30,9 +30,6 @@
 
 A full-stack equipment-rental marketplace where owners can list equipment and customers can search, book, and pay online.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nafsun-baust/rangpur-rental-client/main/assets/rangpur-rental-homepage.jpg" alt="Rangpur Rental homepage preview" width="100%" />
-</p>
 
 - Browse approved equipment with search, filters, and sorting.
 - Includes Customer, Owner, and Admin workflows, favorites, and booking.
