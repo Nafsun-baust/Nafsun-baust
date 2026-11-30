@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="MD Nafsun Kabir — Junior Frontend Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="MD Nafsun Kabir — Full Stack Developer" width="100%" />
 </p>
 
 <h2 align="center">Hi, I'm MD Nafsun Kabir</h2>
-<h3 align="center">Junior Frontend Developer</h3>
+<h3 align="center">Full Stack Developer</h3>
 
 <p align="center">
-  Computer Science and Engineering graduate from Bangladesh Army University of Science and Technology (BAUST), interested in building modern, responsive, and user-friendly web applications.
+  Computer Science and Engineering graduate from Bangladesh Army University of Science and Technology (BAUST), focused on building complete web applications with modern frontend, backend, and database technologies.
 </p>
 
 ---
 
 ## About Me
 
-- I enjoy creating responsive interfaces and practical web applications.
-- I am continuously improving my skills in React.js, Next.js, and TypeScript.
-- I am exploring modern frontend practices, API integration, and AI-assisted development.
-- I build personal projects to strengthen my development and problem-solving skills.
+- I build full-stack web applications using React, Next.js, Node.js, Express.js, and MongoDB.
+- I work with REST APIs, authentication, role-based access, and payment integration.
+- I enjoy creating responsive user interfaces and connecting them with reliable backend services.
+- I continue learning modern development practices and improving my problem-solving skills.
 
 ## Tech Stack
 
@@ -27,40 +27,29 @@
 ## Featured Projects
 
 ### [Rangpur Rental Client — Equipment Rental Marketplace](https://github.com/Nafsun-baust/rangpur-rental-client)
-A responsive equipment-rental marketplace where equipment owners can list items and customers can browse, book, and pay online.
 
-- Browse equipment with search, filters, and sorting.
-- Supports role-based authentication for customers, owners, and admins.
-- Includes equipment details, favorites, booking flow, and Stripe checkout.
-- Provides customer, owner, and admin dashboards with analytics.
-- **Stack:** Next.js, React, Better Auth, MongoDB, Stripe, Framer Motion, Recharts, Tailwind CSS.
-- [Live Demo](https://rangpur-rental-client.vercel.app/) · [Client Source Code](https://github.com/Nafsun-baust/rangpur-rental-client) · [Server Repository](https://github.com/Nafsun-baust/rangpur-rental-server)
+A full-stack equipment-rental marketplace where owners can list equipment and customers can search, book, and pay online.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nafsun-baust/rangpur-rental-client/main/assets/rangpur-rental-homepage.jpg" alt="Rangpur Rental homepage preview" width="100%" />
+</p>
+
+- Browse approved equipment with search, filters, and sorting.
+- Includes Customer, Owner, and Admin workflows, favorites, and booking.
+- Integrates Better Auth, JWT verification, and Stripe Checkout.
+- **Stack:** Next.js, React, TypeScript, Express.js, MongoDB, Better Auth, Stripe, Tailwind CSS.
+- [Live Demo](https://rangpur-rental-client.vercel.app/) · [Client Repository](https://github.com/Nafsun-baust/rangpur-rental-client) · [Server Repository](https://github.com/Nafsun-baust/rangpur-rental-server)
 
 ### [RangpurEvent — Community Event Platform](https://github.com/Nafsun-baust/rangpur-event-client)
-A community platform for creating, discovering, joining, and managing social events in Rangpur.
 
-- Browse upcoming community events and join events while signed in.
-- Create events and edit or delete events you have created.
+A community platform for discovering upcoming events and creating, joining, and managing local events in Rangpur.
+
+- Browse upcoming events and manage joined events.
+- Create, edit, and delete events.
 - Supports email/password and Google sign-in with Better Auth.
-- Includes profile updates and light/dark theme switching.
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Shadcn UI, Better Auth, JWT, Express.js, MongoDB.
-- [Live Demo](https://rangpur-event-frontend.vercel.app/) · [Client Source Code](https://github.com/Nafsun-baust/rangpur-event-client)
-
-### [FitLog — Workout Planner](https://fitlog-nafsun.vercel.app/)
-A workout planning application for exploring exercises and organizing daily workout routines.
-
-- Browse exercises by muscle group and view workout instructions.
-- Build a daily plan, save exercises, and track completion.
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Context API.
-- [Live Demo](https://fitlog-nafsun.vercel.app/) · [Source Code](https://github.com/Nafsun-baust/fitlog)
-
-### [Dev Stack — Technology Stack Builder](https://silver-sundae-b2e30c.netlify.app/)
-An interactive tool for exploring development technologies and building a personalized technology stack.
-
-- Explore technologies by category and add them to a custom stack.
-- Prevent duplicate selections, remove items, or clear the stack.
-- **Stack:** React, TypeScript, Vite, Tailwind CSS.
-- [Live Demo](https://silver-sundae-b2e30c.netlify.app/) · [Source Code](https://github.com/Nafsun-baust/dev-stack)
+- Uses Express.js REST APIs, MongoDB, and JWT verification.
+- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Shadcn UI, Better Auth, Express.js, MongoDB.
+- [Live Demo](https://rangpur-event-frontend.vercel.app/) · [Client Repository](https://github.com/Nafsun-baust/rangpur-event-client) · [Server Repository](https://github.com/Nafsun-baust/rangpur-event)
 
 ## GitHub Statistics
 
