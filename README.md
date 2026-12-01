@@ -65,7 +65,7 @@ A community platform for discovering upcoming events and creating, joining, and 
   <a href="https://www.linkedin.com/in/nafsun-kabir/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://zesty-kulfi-bed487.netlify.app/">
+  <a href="https://nafsunkabir.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:nafsunkabirk@gmail.com">
